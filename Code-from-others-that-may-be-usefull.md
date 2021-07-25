@@ -1,0 +1,1 @@
+[[https://github.com/danfcosta/gnucashpricesupdater|GnuCash Prices Updater]]
